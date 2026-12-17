@@ -3,8 +3,8 @@ class Sidetone < Formula
 
   desc "CW sidetone for LaKey USB paddles"
   homepage "https://github.com/jlecount/sidetone"
-  url "https://github.com/jlecount/sidetone/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "8b0068e89ce5000991f065e2c0ce662025950985de35052d844efb81c329203a"
+  url "https://github.com/jlecount/sidetone/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "063bac721aebbc7bec8e44c20ba5ecee823a6bb2a183b115787bbf8975950e40"
   license "MIT"
 
   depends_on "pkgconf" => :build
